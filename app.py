@@ -9,7 +9,15 @@ st.set_page_config(page_title="LoanJens", page_icon="🏦", layout="centered")
 st.markdown("""
 <style>
 .stApp {
-    background-color: #F3F7FC;
+    background-color: #E8F1FC;
+}
+
+[data-testid="stHeader"] {
+    background-color: #073B75;
+}
+
+h1, h2, h3 {
+    color: #073B75;
 }
 
 [data-testid="stSidebar"] {
@@ -17,15 +25,15 @@ st.markdown("""
 }
 
 .stButton > button {
-    background-color: #2563EB;
+    background-color: #087E8B;
     color: white;
     border-radius: 8px;
     border: none;
 }
 
 .stButton > button:hover {
-    background-color: #1D4ED8;
-    color: white;
+    background-color: #F5C451;
+    color: #073B75;
 }
 </style>
 """, unsafe_allow_html=True)
