@@ -4,7 +4,31 @@ import numpy as np
 import joblib
 from pathlib import Path
 
-st.set_page_config(page_title="Credit Wise | Loan Approval", page_icon="🏦", layout="centered")
+st.set_page_config(page_title="LoanJens", page_icon="🏦", layout="centered")
+
+st.markdown("""
+<style>
+.stApp {
+    background-color: #F3F7FC;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+}
+
+.stButton > button {
+    background-color: #2563EB;
+    color: white;
+    border-radius: 8px;
+    border: none;
+}
+
+.stButton > button:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
+</style>
+""", unsafe_allow_html=True)
 
 BASE_DIR = Path(__file__).resolve().parent
 BUNDLE_PATH = BASE_DIR / "model_bundle.pkl"
@@ -17,7 +41,7 @@ def load_bundle():
         )
     return joblib.load(BUNDLE_PATH)
 
-st.title("🏦 Credit Wise Loan Approval System")
+st.title("🏦 LoanLens")
 st.caption("A machine-learning based loan approval prediction demo.")
 
 try:
